@@ -1,82 +1,100 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>blog-bootstrap</title>
-  <link rel="stylesheet" href="blog.css" />
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Exporting Mondragon</title>
+    <link rel="stylesheet" href="blog.css"/>
 
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.15.1/dist/katex.min.css" integrity="sha384-R4558gYOUz8mP9YWpZJjofhk+zx0AS11p36HnD2ZKj/6JR5z27gSSULCNHIRReVs" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.15.1/dist/katex.min.css" integrity="sha384-R4558gYOUz8mP9YWpZJjofhk+zx0AS11p36HnD2ZKj/6JR5z27gSSULCNHIRReVs" crossorigin="anonymous">
 
-  <!-- The loading of KaTeX is deferred to speed up page rendering -->
-  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.15.1/dist/katex.min.js" integrity="sha384-z1fJDqw8ZApjGO3/unPWUPsIymfsJmyrDVWC8Tv/a1HeOtGmkwNd/7xUS0Xcnvsx" crossorigin="anonymous"></script>
+    <!-- The loading of KaTeX is deferred to speed up page rendering -->
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.15.1/dist/katex.min.js" integrity="sha384-z1fJDqw8ZApjGO3/unPWUPsIymfsJmyrDVWC8Tv/a1HeOtGmkwNd/7xUS0Xcnvsx" crossorigin="anonymous"></script>
 
-  <!-- To automatically render math in text elements, include the auto-render extension: -->
-  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.15.1/dist/contrib/auto-render.min.js" integrity="sha384-+XBljXPPiv+OzfbB3cVmLHf4hdUFHlWNZN5spNQ7rmHTXpd7WvJum6fIACpNNfIR" crossorigin="anonymous"
-          onload="renderMathInElement(document.body);"></script>
+    <!-- To automatically render math in text elements, include the auto-render extension: -->
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.15.1/dist/contrib/auto-render.min.js" integrity="sha384-+XBljXPPiv+OzfbB3cVmLHf4hdUFHlWNZN5spNQ7rmHTXpd7WvJum6fIACpNNfIR" crossorigin="anonymous"
+            onload="renderMathInElement(document.body);"></script>
 
-  <script>
-    document.addEventListener("DOMContentLoaded", function() {
-      renderMathInElement(document.body, {
-        // customised options
-        // • auto-render specific keys, e.g.:
-        delimiters: [
-          {left: '$$', right: '$$', display: true},
-          {left: '$', right: '$', display: false},
-          {left: '\\(', right: '\\)', display: false},
-          {left: '\\[', right: '\\]', display: true}
-        ],
-        // • rendering keys, e.g.:
-        throwOnError : false
-      });
-    });
-  </script>
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            renderMathInElement(document.body, {
+                // customised options
+                // • auto-render specific keys, e.g.:
+                delimiters: [
+                    {left: '$$', right: '$$', display: true},
+                    {left: '$', right: '$', display: false},
+                    {left: '\\(', right: '\\)', display: false},
+                    {left: '\\[', right: '\\]', display: true}
+                ],
+                // • rendering keys, e.g.:
+                throwOnError: false
+            });
+        });
+    </script>
 
-  <script src="blog.js" defer></script>
+    <script src="blog.js" defer></script>
 </head>
 <body>
-  <header>
+<header>
     <div class="container">
-      <h1>blog-bootstrap</h1>
-      <p>A chromium-centric file-only (server-not-needed) blog</p>
-      <p>There's a meta-blog <a href="meta-blog.html" target="_blank">here</a> where I track my progress on modifying/improving this blog's content.</p>
-      <br/>
-      <nav>
-        <ul>
-          <li><a href="#">Home</a></li>
-          <li><a href="#">Articles</a></li>
-          <li><a href="#">About</a></li>
-          <li><a href="#">Contact</a></li>
-        </ul>
-      </nav>
+        <h1>Exporting Mondragon</h1>
+        <p>A chromium-centric file-only (server-not-needed) blog where we show our work as we learn about Mondragon and see if it is possible to export its ethos and structure.</p>
+        <p>There's a meta-blog <a href="meta-blog.html" target="_blank">here</a> where I track my progress on modifying/improving this blog's content.</p>
+        <br/>
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Articles</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
     </div>
-  </header>
+</header>
 
-  <main class="container">
+<main class="container">
     <section class="posts">
 
-      <!-- Copy/Paste this blog and remove the inline <code>style="display: none;"</code> -->
-      <article class="post" style="display: none;">
-        <h3>My first blog entry</h3>
-        <p class="meta">A headline/comment/summary of what this blog entry is about.</p>
-        <p class="meta">2025-06-01 21:22 (UTC-7) by Daniel</p>
-        <p>I did a .fork of <a href="https://github.com/pflagerd/blog-bootstrap" target="_blank">https://github.com/pflagerd/blog-bootstrap</a></p>
-      </article>
+        <!-- Copy/Paste this blog and remove the inline <code>style="display: none;"</code> -->
+        <article class="post" style="display: none;">
+            <h3>My first blog entry</h3>
+            <p class="meta">A headline/comment/summary of what this blog entry is about.</p>
+            <p class="meta">2025-06-01 21:22 (UTC-7) by Daniel</p>
+            <p>I did a .fork of <a href="https://github.com/pflagerd/blog-bootstrap" target="_blank">https://github.com/pflagerd/blog-bootstrap</a></p>
+        </article>
 
-      <article class="post">
-        <h3>My first blog entry</h3>
-        <p class="meta">Put a headline/comment/summary of what this blog entry is about here.</p>
-        <p class="meta">2025-06-01 21:22 (UTC-7) by Daniel</p>
-        <p>I did a .fork of <a href="https://github.com/pflagerd/blog-bootstrap" target="_blank">https://github.com/pflagerd/blog-bootstrap</a></p>
-      </article>
+        <article class="post">
+            <h3>TODO</h3>
+            <p class="meta">What we want to do next for this project.</p>
+            <p class="meta">2025-09-18 08:21 (UTC-7) by Daniel</p>
+            <p style="margin-left: 0rem;"><label><input type="checkbox"> </label> Learn about <a href="https://en.wikipedia.org/wiki/Mondragon_Corporation" target="_blank">Mondragon</a></p>
+            <p style="margin-left: 1rem;"><label><input type="checkbox"> </label> Write a short essay on Mondragon's history.</p>
+            <p style="margin-left: 1rem;"><label><input type="checkbox"> </label> Find an existing video talking about Mondragon's history.</p>
+            <p style="margin-left: 1rem;"><label><input type="checkbox"> </label> Make a video talking about Mondragon's history.</p>
+            <p style="margin-left: 0rem;"><label><input type="checkbox"> </label> Connect with one or more existing Mondragon coops who might want to do business in the US. Help them/Learn from them.</p>
+            <p style="margin-left: 0rem;"><label><input type="checkbox"> </label> How can we import Mondragon's ethos/spirit/business practices etc?</p>
+            <p style="margin-left: 0rem;"><label><input type="checkbox"> </label> Find out who the <a href="https://en.wikipedia.org/wiki/Mondragon_Corporation#:~:text=3)%2C%20Romania%20(3)%2C-,United%20States%20(4),-%2C%20Turkey%20(2)%2C%20Portugal" target="_blank">three US subsidiaries</a> are and connect with them, learn from them, help them.</p>
+
+
+        </article>
+
+        <article class="post">
+            <h3>Harry and Dan talk Mondragon</h3>
+            <p class="meta">We both share Christian idealism and faith. We both wish such a thing were possible in this world. We both believe it can, because it is Christ's way.</p>
+            <p class="meta">2025-09-18 08:30 (UTC-7) by Daniel</p>
+            <p>What a beautiful life-mission. To bring such a Christ-like vision, ethos, organization and community to the world Capital of the Pagan Neo-Roman Imperialism - the USA.</p>
+            <p>Well okay, perhaps Cascadia (BC, Washington and Oregon) are uniquely suited to be seed locations as our culture is already more collectivist and conservationist than many other parts of the US (and Canada).</p>
+            <p>Maybe we're not New Rome (that is probably Washington DC), but we are at a historical period which closely echos that of first century Rome. The same injustices and inequalities exist here which provided the fertile soil for Christianity to take root.</p>
+            <p>Of course, Rome subsumed and corrupted Christianity - but only because it HAD TO.  Christianity was that threatening to the Roman power structure.  Just as it is today.</p>
+        </article>
 
     </section>
-  </main>
+</main>
 
-  <footer>
+<footer>
     <div class="container">
-      <p>&copy; 2025 Daniel P. Pflager. All rights reserved.</p>
+        <p>&copy; 2025 Daniel P. Pflager. All rights reserved.</p>
     </div>
-  </footer>
+</footer>
 </body>
 </html>
